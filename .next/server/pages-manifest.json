@@ -1,8 +1,12 @@
 {
   "/_app": "pages/_app.js",
+  "/contact": "pages/contact.html",
+  "/about": "pages/about.html",
   "/_error": "pages/_error.js",
+  "/": "pages/index.html",
+  "/legal": "pages/legal.html",
+  "/products": "pages/products.html",
+  "/projects": "pages/projects.html",
   "/_document": "pages/_document.js",
-  "/legal": "pages/legal.js",
-  "/about": "pages/about.js",
-  "/products": "pages/products.js"
+  "/404": "pages/404.html"
 }
