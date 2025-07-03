@@ -80,51 +80,51 @@ const About = () => {
                 <tr className="border-b">
                   <td className="py-4 px-6 font-medium">Cashback/Rental</td>
                   <td className="py-4 px-6 text-center">None<FiXCircle className="mx-auto text-red-500"/></td>
-                  <td className="py-4 px-6 text-center">Partial(5-8%)<FiXCircle className="mx-auto text-red-500"/></td>
+                  <td className="py-4 px-6 text-center">Partial(5-8%)</td>
                   <td className="py-4 px-6 text-center">None<FiXCircle className="mx-auto text-red-500"/></td>
                   <td className="py-4 px-6 text-center font-bold text-blue-600">50% Cashback + 40% Rental<FiCheckCircle className="mx-auto text-green-500"/></td>
                 </tr>
                 <tr className="border-b bg-gray-50">
                   <td className="py-4 px-6 font-medium">Entry Cost</td>
-                  <td className="py-4 px-6 text-center">High(70-100%)</td>
+                  <td className="py-4 px-6 text-center">High(70-100%)<FiXCircle className="mx-auto text-red-500"/></td>
                   <td className="py-4 px-6 text-center">Moderate(10-30%)</td>
-                  <td className="py-4 px-6 text-center">High</td>
-                  <td className="py-4 px-6 text-center font-bold text-blue-600">10%</td>
+                  <td className="py-4 px-6 text-center">High<FiXCircle className="mx-auto text-red-500"/></td>
+                  <td className="py-4 px-6 text-center font-bold text-blue-600">10%<FiCheckCircle className="mx-auto text-green-500"/></td>
                 </tr>
                 <tr className="border-b">
                   <td className="py-4 px-6 font-medium">Legal Protection</td>
-                  <td className="py-4 px-6 text-center">Weak</td>
+                  <td className="py-4 px-6 text-center">Weak<FiXCircle className="mx-auto text-red-500"/></td>
                   <td className="py-4 px-6 text-center">Partial</td>
-                  <td className="py-4 px-6 text-center">informal</td>
-                  <td className="py-4 px-6 text-center font-bold text-blue-600">Full Legal Protection</td>
+                  <td className="py-4 px-6 text-center">informal<FiXCircle className="mx-auto text-red-500"/></td>
+                  <td className="py-4 px-6 text-center font-bold text-blue-600">Full Legal Protection<FiCheckCircle className="mx-auto text-green-500"/></td>
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="py-4 px-6 font-medium">Risk Mitigation</td>
-                  <td className="py-4 px-6 text-center">None</td>
+                  <td className="py-4 px-6 text-center">None<FiXCircle className="mx-auto text-red-500"/></td>
                   <td className="py-4 px-6 text-center">Limited</td>
-                  <td className="py-4 px-6 text-center">None</td>
-                  <td className="py-4 px-6 text-center font-bold text-blue-600">Registered Agreement</td>
+                  <td className="py-4 px-6 text-center">None<FiXCircle className="mx-auto text-red-500"/></td>
+                  <td className="py-4 px-6 text-center font-bold text-blue-600">Registered Agreement<FiCheckCircle className="mx-auto text-green-500"/></td>
                 </tr>
                 <tr className="border-b">
                   <td className="py-4 px-6 font-medium">Revenue Share</td>
-                  <td className="py-4 px-6 text-center">100% Developer</td>
+                  <td className="py-4 px-6 text-center">100% Developer<FiXCircle className="mx-auto text-red-500"/></td>
                   <td className="py-4 px-6 text-center">Shared,Unclear</td>
                   <td className="py-4 px-6 text-center">Skewed to Builder</td>
-                  <td className="py-4 px-6 text-center font-bold text-blue-600">Balanced Model</td>
+                  <td className="py-4 px-6 text-center font-bold text-blue-600">Balanced Model<FiCheckCircle className="mx-auto text-green-500"/></td>
                 </tr>
                 <tr className="border-b">
                   <td className="py-4 px-6 font-medium">Liquidity</td>
-                  <td className="py-4 px-6 text-center">Low</td>
+                  <td className="py-4 px-6 text-center">Low<FiXCircle className="mx-auto text-red-500"/></td>
                   <td className="py-4 px-6 text-center">Moderate</td>
-                  <td className="py-4 px-6 text-center">Illiquid</td>
-                  <td className="py-4 px-6 text-center font-bold text-blue-600">Defined Exit Strategy</td>
+                  <td className="py-4 px-6 text-center">Illiquid<FiXCircle className="mx-auto text-red-500"/></td>
+                  <td className="py-4 px-6 text-center font-bold text-blue-600">Defined Exit Strategy<FiCheckCircle className="mx-auto text-green-500"/></td>
                 </tr>
                 <tr className="border-b">
                   <td className="py-4 px-6 font-medium">Scalability</td>
-                  <td className="py-4 px-6 text-center">Local</td>
-                  <td className="py-4 px-6 text-center">Limited</td>
-                  <td className="py-4 px-6 text-center">Fragmented</td>
-                  <td className="py-4 px-6 text-center font-bold text-blue-600">Plug-and-Play Model</td>
+                  <td className="py-4 px-6 text-center">Local<FiXCircle className="mx-auto text-red-500"/></td>
+                  <td className="py-4 px-6 text-center">Limited <FiXCircle className="mx-auto text-red-500"/></td>
+                  <td className="py-4 px-6 text-center">Fragmented<FiXCircle className="mx-auto text-red-500"/></td>
+                  <td className="py-4 px-6 text-center font-bold text-blue-600">Plug-and-Play Model<FiCheckCircle className="mx-auto text-green-500"/></td>
                 </tr>
               </tbody>
             </table>
