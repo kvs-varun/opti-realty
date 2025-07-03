@@ -72,33 +72,59 @@ const About = () => {
                   <th className="py-4 px-6 text-left font-semibold">Feature</th>
                   <th className="py-4 px-6 text-center font-semibold">Traditional Firms</th>
                   <th className="py-4 px-6 text-center font-semibold">REITs/Fractionals</th>
+                  <th className="py-4 px-6 text-center font-semibold">Builder Schemes</th>
                   <th className="py-4 px-6 text-center font-semibold bg-blue-700">Opti Realty</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b">
-                  <td className="py-4 px-6 font-medium">Cashback</td>
-                  <td className="py-4 px-6 text-center"><FiXCircle className="mx-auto text-red-500" /></td>
-                  <td className="py-4 px-6 text-center"><FiXCircle className="mx-auto text-red-500" /></td>
-                  <td className="py-4 px-6 text-center"><FiCheckCircle className="mx-auto text-green-500" /></td>
+                  <td className="py-4 px-6 font-medium">Cashback/Rental</td>
+                  <td className="py-4 px-6 text-center">None<FiXCircle className="mx-auto text-red-500"/></td>
+                  <td className="py-4 px-6 text-center">Partial(5-8%)<FiXCircle className="mx-auto text-red-500"/></td>
+                  <td className="py-4 px-6 text-center">None<FiXCircle className="mx-auto text-red-500"/></td>
+                  <td className="py-4 px-6 text-center font-bold text-blue-600">50% Cashback + 40% Rental<FiCheckCircle className="mx-auto text-green-500"/></td>
                 </tr>
                 <tr className="border-b bg-gray-50">
                   <td className="py-4 px-6 font-medium">Entry Cost</td>
-                  <td className="py-4 px-6 text-center">100%</td>
-                  <td className="py-4 px-6 text-center">30%</td>
+                  <td className="py-4 px-6 text-center">High(70-100%)</td>
+                  <td className="py-4 px-6 text-center">Moderate(10-30%)</td>
+                  <td className="py-4 px-6 text-center">High</td>
                   <td className="py-4 px-6 text-center font-bold text-blue-600">10%</td>
                 </tr>
                 <tr className="border-b">
-                  <td className="py-4 px-6 font-medium">Legal</td>
+                  <td className="py-4 px-6 font-medium">Legal Protection</td>
                   <td className="py-4 px-6 text-center">Weak</td>
                   <td className="py-4 px-6 text-center">Partial</td>
-                  <td className="py-4 px-6 text-center font-bold text-blue-600">Full</td>
+                  <td className="py-4 px-6 text-center">informal</td>
+                  <td className="py-4 px-6 text-center font-bold text-blue-600">Full Legal Protection</td>
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="py-4 px-6 font-medium">Risk Mitigation</td>
                   <td className="py-4 px-6 text-center">None</td>
                   <td className="py-4 px-6 text-center">Limited</td>
-                  <td className="py-4 px-6 text-center font-bold text-blue-600">Guaranteed</td>
+                  <td className="py-4 px-6 text-center">None</td>
+                  <td className="py-4 px-6 text-center font-bold text-blue-600">Registered Agreement</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="py-4 px-6 font-medium">Revenue Share</td>
+                  <td className="py-4 px-6 text-center">100% Developer</td>
+                  <td className="py-4 px-6 text-center">Shared,Unclear</td>
+                  <td className="py-4 px-6 text-center">Skewed to Builder</td>
+                  <td className="py-4 px-6 text-center font-bold text-blue-600">Balanced Model</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="py-4 px-6 font-medium">Liquidity</td>
+                  <td className="py-4 px-6 text-center">Low</td>
+                  <td className="py-4 px-6 text-center">Moderate</td>
+                  <td className="py-4 px-6 text-center">Illiquid</td>
+                  <td className="py-4 px-6 text-center font-bold text-blue-600">Defined Exit Strategy</td>
+                </tr>
+                <tr className="border-b">
+                  <td className="py-4 px-6 font-medium">Scalability</td>
+                  <td className="py-4 px-6 text-center">Local</td>
+                  <td className="py-4 px-6 text-center">Limited</td>
+                  <td className="py-4 px-6 text-center">Fragmented</td>
+                  <td className="py-4 px-6 text-center font-bold text-blue-600">Plug-and-Play Model</td>
                 </tr>
               </tbody>
             </table>
