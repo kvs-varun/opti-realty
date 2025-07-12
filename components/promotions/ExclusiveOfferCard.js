@@ -42,7 +42,7 @@ export default function ExclusiveOfferCard() {
             >
               <span className="text-2xl">&times;</span>
             </button>
-            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2 text-center tracking-tight">Exclusive Corporate Offer</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2 text-center tracking-tight">Exclusive Offer</h2>
             <p className="text-base md:text-lg text-gray-600 mb-6 text-center max-w-xs">
               Unlock <span className="font-semibold text-blue-700">18L Cashback</span> on select 3BHK flats.<br />
               Only <span className="font-semibold text-blue-700">10% Down Payment</span>.<br />
