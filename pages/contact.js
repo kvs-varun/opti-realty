@@ -38,14 +38,18 @@ const Contact = () => {
                     <FaPhone className="text-blue-600 mt-1 mr-4 flex-shrink-0" size={20}/>
                     <div>
                       <h4 className="font-semibold text-gray-800">Phone</h4>
-                      <p className="text-gray-600">+91 9876543210</p>
+                      <p className="text-gray-600">+91 95159 43506</p>
+                      <p className="text-gray-600">+91 78934 36702</p>
+                      <p className="text-gray-600">+91 81210 60707</p>
                     </div>
                   </div>
                   <div className="flex items-start">
                     <FaWhatsapp className="text-blue-600 mt-1 mr-4 flex-shrink-0" size={20}/>
                     <div>
                       <h4 className="font-semibold text-gray-800">WhatsApp</h4>
-                      <p className="text-gray-600">+91 9876543210</p>
+                      <p className="text-gray-600">+91 95159 43506</p>
+                      <p className="text-gray-600">+91 78934 36702</p>
+                      <p className="text-gray-600">+91 81210 60707</p>
                     </div>
                   </div>
                   <div className="flex items-start">
@@ -59,7 +63,7 @@ const Contact = () => {
                     <FaMapMarkerAlt className="text-blue-600 mt-1 mr-4 flex-shrink-0" size={20}/>
                     <div>
                       <h4 className="font-semibold text-gray-800">Address</h4>
-                      <p className="text-gray-600">Rajapushpa Summit, SY. 130P & 115/1P, Financial District, Hyderabad, Telangana 500032.</p>
+                      <p className="text-gray-600">SY: 11, KRISHE EMERALD, KONDAPUR MAIN ROAD, LAXMI CYBER CITY, WHITEFIELDS, HYDERABAD, 500081</p>
                     </div>
                   </div>
                 </div>
@@ -73,7 +77,7 @@ const Contact = () => {
               >
                 <iframe
                   title="Opti Realty Office Location"
-                  src="https://www.google.com/maps?q=Rajapushpa+Summit,+SY.+130P+%26+115/1P,+Financial+District,+Hyderabad,+Telangana+500032&hl=en&z=16&output=embed"
+                  src="https://www.google.com/maps?q=SY:+11,+KRISHE+EMERALD,+KONDAPUR+MAIN+ROAD,+LAXMI+CYBER+CITY,+WHITEFIELDS,+HYDERABAD,+500081&hl=en&z=16&output=embed"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}

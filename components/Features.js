@@ -18,8 +18,8 @@ const features = [
     icon: FiLogIn,
   },
   {
-    name: 'RERA Registered Agreements',
-    description: 'Invest with confidence through RERA registered agreements that ensure full transparency and compliance.',
+    name: 'RERA Registered Projects',
+    description: 'Invest with confidence through RERA registered projects that ensure full transparency and compliance.',
     icon: FiAward,
   },
   {

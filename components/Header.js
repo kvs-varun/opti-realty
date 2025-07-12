@@ -62,9 +62,9 @@ const Header = () => {
             <div className="flex-shrink-0" style={{ width: 280, paddingLeft: 40, display: 'flex', alignItems: 'center' }}>
               <Link href="/" className="flex items-center group">
                   <img
-                    src="/OG logoo.png"
+                    src="/nobglogo.png"
                     alt="Opti Realty Logo"
-                    className="h-16 w-auto object-contain"
+                    className="h-24 w-auto object-contain"
                     style={{ maxWidth: '100%' }}
                   />
                   {/* If you want a text logo, uncomment below and style as needed */}

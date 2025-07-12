@@ -21,23 +21,6 @@ const legalPillars = [
   },
 ];
 
-const downloadableDocs = [
-  {
-    title: 'Sample Sale Agreement',
-    description: 'Review a sample of our RERA-compliant sale agreement to understand the terms and conditions.',
-    link: '/documents/sample-sale-agreement.pdf',
-  },
-  {
-    title: 'Project Brochure: Hyderabad',
-    description: 'Download the detailed brochure for our flagship project in Hyderabad.',
-    link: '/documents/project-brochure-hyderabad.pdf',
-  },
-  {
-    title: 'Investment Model Whitepaper',
-    description: 'A comprehensive document detailing the financial and legal structure of our investment model.',
-    link: '/documents/investment-model-whitepaper.pdf',
-  },
-];
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -67,24 +50,6 @@ const pillarItemVariants = {
   hover: {
     y: -5,
     boxShadow: '0px 12px 25px rgba(0,0,0,0.1)',
-    transition: { duration: 0.2 }
-  }
-};
-
-const docItemVariants = {
-  hidden: { opacity: 0, y: 20 },
-  visible: (i) => ({
-    opacity: 1,
-    y: 0,
-    transition: {
-      delay: i * 0.1,
-      duration: 0.5,
-      ease: [0.16, 1, 0.3, 1]
-    },
-  }),
-  hover: {
-    y: -2,
-    boxShadow: '0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)',
     transition: { duration: 0.2 }
   }
 };
@@ -194,65 +159,6 @@ const Legal = () => {
             <p className="text-gray-800 text-base mt-8">
               By using Opti-Realty.com, you acknowledge that you have read, understood, and agree to be bound by this Disclosure and Disclaimer.
             </p>
-          </div>
-        </div>
-      </section>
-      {/* Downloadable Documents Section */}
-      <section className="py-24 bg-gray-50">
-        <div className="container mx-auto px-6">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-extrabold text-gray-900">Legal & Information Center</h2>
-            <p className="mt-4 max-w-2xl mx-auto text-lg text-gray-600">Access key documents to understand our commitment to transparency.</p>
-          </div>
-          <div className="max-w-4xl mx-auto">
-            <motion.div
-              className="space-y-6"
-              variants={containerVariants}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, amount: 0.3 }}
-            >
-              {downloadableDocs.map((doc, index) => (
-                <motion.div
-                  key={doc.title}
-                  custom={index}
-                  variants={docItemVariants}
-                  initial="hidden"
-                  whileInView="visible"
-                  whileHover="hover"
-                  viewport={{ once: true, margin: "-50px" }}
-                  className="bg-white p-6 rounded-lg shadow-md flex items-center justify-between hover:shadow-lg transition-shadow duration-300"
-                >
-                  <div className="flex items-center">
-                    <motion.div 
-                      className="p-2 bg-blue-50 rounded-lg mr-5"
-                      whileHover={{ rotate: 5, scale: 1.1 }}
-                      transition={{ type: 'spring', stiffness: 300 }}
-                    >
-                      <FiFileText className="h-6 w-6 text-blue-500" />
-                    </motion.div>
-                    <div>
-                      <h3 className="text-lg font-bold text-gray-800">{doc.title}</h3>
-                      <p className="text-gray-600 text-sm">{doc.description}</p>
-                    </div>
-                  </div>
-                  <motion.a
-                    href={doc.link}
-                    download
-                    whileHover={{ 
-                      scale: 1.05, 
-                      backgroundColor: '#1d4ed8',
-                      boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)'
-                    }}
-                    whileTap={{ scale: 0.98 }}
-                    className="flex items-center px-4 py-2 bg-blue-600 text-white rounded-lg transition-all duration-300"
-                  >
-                    <FiDownload className="h-4 w-4 mr-2" />
-                    <span>Download</span>
-                  </motion.a>
-                </motion.div>
-              ))}
-            </motion.div>
           </div>
         </div>
       </section>

@@ -1,20 +1,27 @@
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { FiMail, FiPhone, FiMapPin, FiLinkedin, FiTwitter, FiFacebook, FiArrowUpRight } from 'react-icons/fi';
+import { FiMail, FiPhone, FiMapPin, FiArrowUpRight } from 'react-icons/fi';
 
 const Footer = () => {
-  const socialIcons = [
-    { icon: FiLinkedin, url: '#' },
-    { icon: FiTwitter, url: '#' },
-    { icon: FiFacebook, url: '#' }
-  ];
 
   const contactItems = [
-    { icon: FiMapPin, text: 'Rajapushpa Summit, Financial District, Hyderabad, 500032' },
+    { icon: FiMapPin, text: 'SY: 11, KRISHE EMERALD, KONDAPUR MAIN ROAD, LAXMI CYBER CITY, WHITEFIELDS, HYDERABAD, 500081',
+      url: 'https://www.google.com/maps?q=SY:+11,+KRISHE+EMERALD,+KONDAPUR+MAIN+ROAD,+LAXMI+CYBER+CITY,+WHITEFIELDS,+HYDERABAD,+500081'
+    },
     { 
       icon: FiPhone, 
-      text: '+91 98765 43210',
-      url: 'tel:+919876543210' 
+      text: '+91 95159 43506',
+      url: 'tel:+919515943506' 
+    },
+    { 
+      icon: FiPhone, 
+      text: '+91 78934 36702',
+      url: 'tel:+917893436702'
+    },
+    { 
+      icon: FiPhone, 
+      text: '+91 81210 60707',
+      url: 'tel:+918121060707'
     },
     { 
       icon: FiMail, 
@@ -60,11 +67,11 @@ const Footer = () => {
       viewport={{ once: true, margin: "-50px" }}
       variants={staggerContainer}
     >
-      <div className="container mx-auto px-6 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+      <div className="max-w-7xl mx-auto px-6 py-16">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-24 lg:gap-32">
           {/* About Section */}
           <motion.div 
-            className="lg:col-span-1"
+            className=""
             variants={fadeInUp}
           >
             <motion.h3 
@@ -81,7 +88,7 @@ const Footer = () => {
           </motion.div>
 
           {/* Quick Links */}
-          <motion.div variants={fadeInUp}>
+          <motion.div variants={fadeInUp} className="">
             <h3 className="text-lg font-semibold text-white tracking-wider mb-6">Quick Links</h3>
             <ul className="space-y-3">
               {quickLinks.map((link, index) => (
@@ -105,7 +112,7 @@ const Footer = () => {
           </motion.div>
 
           {/* Contact Info */}
-          <motion.div variants={fadeInUp}>
+          <motion.div variants={fadeInUp} className="">
             <h3 className="text-lg font-semibold text-white tracking-wider mb-6">Contact Info</h3>
             <div className="space-y-4 text-sm">
               {contactItems.map((item, index) => {
@@ -139,34 +146,6 @@ const Footer = () => {
                   </motion.div>
                 );
               })}
-            </div>
-          </motion.div>
-
-          {/* Social Media */}
-          <motion.div variants={fadeInUp}>
-            <h3 className="text-lg font-semibold text-white tracking-wider mb-6">Follow Us</h3>
-            <div className="flex space-x-5">
-              {socialIcons.map((social, index) => (
-                <motion.a
-                  key={index}
-                  href={social.url}
-                  aria-label={social.icon.name}
-                  className="relative group"
-                  whileHover={{ y: -3 }}
-                  whileTap={{ scale: 0.95 }}
-                  variants={fadeInUp}
-                  custom={index}
-                >
-                  <div className="p-3 bg-gray-800 rounded-full group-hover:bg-blue-600 transition-colors duration-300">
-                    <social.icon 
-                      className="h-5 w-5 text-gray-300 group-hover:text-white transition-colors duration-300"
-                    />
-                  </div>
-                  <span className="absolute -bottom-8 left-1/2 transform -translate-x-1/2 opacity-0 group-hover:opacity-100 text-xs bg-gray-800 text-white px-2 py-1 rounded whitespace-nowrap transition-opacity duration-300">
-                    {social.icon.name.replace('Fi', '')}
-                  </span>
-                </motion.a>
-              ))}
             </div>
           </motion.div>
         </div>

@@ -1,1 +1,1 @@
-self.__REACT_LOADABLE_MANIFEST="{}"
+self.__REACT_LOADABLE_MANIFEST="{\"pages\\\\_app.js -> @/components/promotions/PromotionsProvider\":{\"id\":\"pages\\\\_app.js -> @/components/promotions/PromotionsProvider\",\"files\":[\"static/chunks/components_promotions_PromotionsProvider_js.js\"]}}"
