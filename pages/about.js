@@ -2,6 +2,7 @@ import Head from 'next/head';
 import PageBanner from '@/components/PageBanner';
 import { motion } from 'framer-motion';
 import { FiXCircle, FiCheckCircle } from 'react-icons/fi';
+import Team from './team';
 
 const About = () => {
   return (
@@ -131,6 +132,7 @@ const About = () => {
           </motion.div>
         </div>
       </section>
+      <Team />
     </div>
     </>
   );
