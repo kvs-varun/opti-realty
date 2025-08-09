@@ -57,8 +57,10 @@ export default function SEO({
       <link rel="icon" href="/OG logo.png" type="image/png" />
       <link rel="shortcut icon" href="/OG logo.png" type="image/png" />
       <link rel="apple-touch-icon" href="/OG logo.png" />
-      <link rel="icon" type="image/png" sizes="32x32" href="/OG logo.png" />
-      <link rel="icon" type="image/png" sizes="16x16" href="/OG logo.png" />
+      <link rel="icon" type="image/png" sizes="32x32" href="/logo.png" />
+      <link rel="icon" type="image/png" sizes="16x16" href="/logo.png" />
+      <link rel="icon" href="/favicon.ico" />
+      <link rel="mask-icon" href="/logo.png" color="#1a365d" />
       <meta name="theme-color" content="#1a365d" />
 
       {/* Open Graph */}
