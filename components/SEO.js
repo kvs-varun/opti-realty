@@ -4,12 +4,12 @@ const SITE_NAME = 'Opti Realty';
 const DEFAULT_TITLE = 'Opti Realty | Real Estate Investment with Cashback & Rental Returns';
 const DEFAULT_DESC = 'Own more, pay less. Opti Realty offers a unique model with cashback and rental returns. Invest smarter in real estate.';
 const DEFAULT_IMAGE = '/OG logo.png';
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://optirealty.com';
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://opti-realty.com';
 
 export default function SEO({
   title = DEFAULT_TITLE,
   description = DEFAULT_DESC,
-  keywords = 'Opti Realty, Opti, real estate, investment, cashback, rental returns, property, Hyderabad',
+  keywords = 'Opti Realty, Opti, Opti Reality, opti realty, opti reality, real estate investment, cashback, rental returns, property, Hyderabad',
   urlPath = '/',
   image = DEFAULT_IMAGE,
   noIndex = false,
@@ -24,13 +24,29 @@ export default function SEO({
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: SITE_NAME,
+    alternateName: ['Opti', 'Opti Realty', 'Opti Reality'],
     url: BASE_URL,
     logo: imageUrl,
+  };
+
+  const webSiteJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: SITE_NAME,
+    alternateName: ['Opti', 'Opti Realty', 'Opti Reality'],
+    url: BASE_URL,
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: `${BASE_URL}/?q={search_term_string}`,
+      'query-input': 'required name=search_term_string',
+    },
   };
 
   return (
     <Head>
       <title>{title}</title>
+      <meta name="application-name" content={SITE_NAME} />
+      <meta name="apple-mobile-web-app-title" content={SITE_NAME} />
       <meta name="description" content={description} />
       <meta name="keywords" content={keywords} />
       <meta name="robots" content={robots} />
@@ -41,6 +57,8 @@ export default function SEO({
       <link rel="icon" href="/OG logo.png" type="image/png" />
       <link rel="shortcut icon" href="/OG logo.png" type="image/png" />
       <link rel="apple-touch-icon" href="/OG logo.png" />
+      <link rel="icon" type="image/png" sizes="32x32" href="/OG logo.png" />
+      <link rel="icon" type="image/png" sizes="16x16" href="/OG logo.png" />
       <meta name="theme-color" content="#1a365d" />
 
       {/* Open Graph */}
@@ -59,6 +77,7 @@ export default function SEO({
 
       {/* JSON-LD */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteJsonLd) }} />
       {jsonLd && (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       )}
