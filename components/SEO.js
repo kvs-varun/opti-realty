@@ -16,8 +16,17 @@ export default function SEO({
   jsonLd = null,
 }) {
   const url = `${BASE_URL}${urlPath.startsWith('/') ? urlPath : `/${urlPath}`}`;
-  const imageUrl = image?.startsWith('http') ? image : `${BASE_URL}${image}`;
+  const rawImageUrl = image?.startsWith('http') ? image : `${BASE_URL}${image}`;
+  const imageUrl = encodeURI(rawImageUrl);
   const robots = noIndex ? 'noindex, nofollow' : 'index, follow';
+
+  const orgJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: SITE_NAME,
+    url: BASE_URL,
+    logo: imageUrl,
+  };
 
   return (
     <Head>
@@ -27,6 +36,12 @@ export default function SEO({
       <meta name="robots" content={robots} />
       <meta name="viewport" content="width=device-width, initial-scale=1" />
       <link rel="canonical" href={url} />
+
+      {/* Icons/Favicons */}
+      <link rel="icon" href="/OG logo.png" type="image/png" />
+      <link rel="shortcut icon" href="/OG logo.png" type="image/png" />
+      <link rel="apple-touch-icon" href="/OG logo.png" />
+      <meta name="theme-color" content="#1a365d" />
 
       {/* Open Graph */}
       <meta property="og:type" content="website" />
@@ -43,12 +58,10 @@ export default function SEO({
       <meta name="twitter:image" content={imageUrl} />
 
       {/* JSON-LD */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }} />
       {jsonLd && (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       )}
-
-      {/* PWA manifest placeholder (optional) */}
-      <link rel="icon" href="/logo.png" />
     </Head>
   );
 } 
