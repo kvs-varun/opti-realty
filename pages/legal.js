@@ -2,6 +2,7 @@ import Head from 'next/head';
 import PageBanner from '@/components/PageBanner';
 import { motion } from 'framer-motion';
 import { FiFileText, FiShield, FiCheckSquare, FiDownload, FiAward } from 'react-icons/fi';
+import SEO from '@/components/SEO';
 
 const legalPillars = [
   {
@@ -54,14 +55,15 @@ const pillarItemVariants = {
   }
 };
 
-const Legal = () => {
+export default function LegalPage() {
   return (
     <>
-      <Head>
-        <title>Legal & Compliance | Opti Realty</title>
-        <meta name="description" content="Learn about Opti Realty's robust legal framework, RERA registered agreements, and transparent compliance. Download key legal documents and understand our commitment to investor security." />
-        <meta name="keywords" content="rera registered, real estate legal, property compliance, investment security, sale agreement, opti realty legal" />
-      </Head>
+      <SEO
+        urlPath="/legal"
+        title="Legal | Opti Realty"
+        description="Legal information, policies, and compliance at Opti Realty."
+        noIndex={false}
+      />
       <div>
       <PageBanner
         title="Legal & Compliance"
@@ -165,6 +167,4 @@ const Legal = () => {
     </div>
     </>
   );
-};
-
-export default Legal;
+}

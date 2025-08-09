@@ -3,6 +3,7 @@ import PageBanner from '@/components/PageBanner';
 import { motion } from 'framer-motion';
 import { FiGift, FiTrendingUp, FiShield, FiCheckSquare, FiLogOut, FiPieChart, FiLayers, FiBriefcase } from 'react-icons/fi';
 import CountUp from 'react-countup';
+import SEO from '@/components/SEO';
 
 const services = [
   {
@@ -74,12 +75,11 @@ const itemVariants = {
 const Products = () => {
   return (
     <>
-      <Head>
-        <title>Products & Services | Opti Realty</title>
-        <meta name="description" content="Discover Opti Realty's products and services, including our flagship cashback property investment, guaranteed rental payouts, and secure exit strategies."
-        />
-        <meta name="keywords" content="cashback property, rental income, real estate services, property investment products, secure real estate investment" />
-      </Head>
+      <SEO
+        urlPath="/products"
+        title="Products | Opti Realty"
+        description="Discover Opti Realty products and offerings designed to maximize returns with cashback and rental income."
+      />
       <div>
       <PageBanner
         title="Products & Services"

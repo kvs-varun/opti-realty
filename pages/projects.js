@@ -1,6 +1,7 @@
 import Head from 'next/head';
 import PageBanner from '@/components/PageBanner';
 import { motion } from 'framer-motion';
+import SEO from '@/components/SEO';
 
 const projects = [
   {
@@ -49,11 +50,11 @@ const cardVariants = {
 const Projects = () => {
   return (
     <>
-      <Head>
-        <title>Our Projects | Opti Realty</title>
-        <meta name="description" content="Explore premier real estate projects by Opti Realty in Hyderabad. High-growth properties with our unique 50% cashback and guaranteed rental returns." />
-        <meta name="keywords" content="opti realty projects, hyderabad projects, real estate hyderabad, new projects hyderabad, property investment hyderabad" />
-      </Head>
+      <SEO
+        urlPath="/projects"
+        title="Projects | Opti Realty"
+        description="Explore Opti Realty projects with attractive cashback and rental return opportunities."
+      />
       <div>
       <PageBanner
         title="Our Projects"

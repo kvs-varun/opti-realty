@@ -2,15 +2,17 @@ import Head from 'next/head';
 import Hero from '@/components/Hero';
 import Features from '@/components/Features';
 import { motion } from 'framer-motion';
+import SEO from '@/components/SEO';
 
 export default function Home() {
   return (
     <>
-      <Head>
-        <title>Opti Realty | Real Estate Investment with Cashback & Rental Returns</title>
-        <meta name="description" content="Opti Realty introduces a revolutionary real estate model with 50% cashback and 40% rental returns. Own property for just 10% of its value and enjoy guaranteed passive income." />
-        <meta name="keywords" content="real estate investment, cashback property, rental returns, passive income, property ownership, opti realty, hyderabad real estate" />
-      </Head>
+      <SEO
+        urlPath="/"
+        title="Opti Realty | Cashback & Rental Return Real Estate Investments"
+        description="Invest smarter with Opti Realty’s unique cashback and rental return model. Explore projects and own property with just 10% down payment."
+        keywords="Opti Realty, Opti, real estate investment, cashback, rental returns, property Hyderabad"
+      />
       <div>
       <Hero
         heading="Own More. Pay Less. Profit Always."

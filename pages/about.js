@@ -3,15 +3,16 @@ import PageBanner from '@/components/PageBanner';
 import { motion } from 'framer-motion';
 import { FiXCircle, FiCheckCircle } from 'react-icons/fi';
 import Team from './team';
+import SEO from '@/components/SEO';
 
 const About = () => {
   return (
     <>
-      <Head>
-        <title>About Opti Realty | Our Mission & Innovative Real Estate Model</title>
-        <meta name="description" content="Learn about Opti Realty's mission to solve real estate unaffordability with our unique cashback and rental return model. Discover how we compare to traditional firms and REITs." />
-        <meta name="keywords" content="about opti realty, real estate innovation, property investment model, real estate transparency, investor-friendly real estate" />
-      </Head>
+      <SEO
+        urlPath="/about"
+        title="Leadership | Opti Realty"
+        description="Meet the leadership behind Opti Realty – experienced professionals redefining real estate investment with cashback & rental returns."
+      />
       <div>
       <PageBanner
         title="About Opti Realty"

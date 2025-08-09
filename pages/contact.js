@@ -2,15 +2,16 @@ import Head from 'next/head';
 import PageBanner from '@/components/PageBanner';
 import { motion } from 'framer-motion';
 import { FaPhone, FaWhatsapp, FaEnvelope, FaMapMarkerAlt } from 'react-icons/fa';
+import SEO from '@/components/SEO';
 
 const Contact = () => {
   return (
     <>
-      <Head>
-        <title>Contact Us | Opti Realty</title>
-        <meta name="description" content="Get in touch with Opti Realty for inquiries about our unique real estate investment model, to schedule a site visit, or for any other questions. Contact us via phone, WhatsApp, or email." />
-        <meta name="keywords" content="contact opti realty, opti realty address, real estate hyderabad, property investment contact, schedule site visit" />
-      </Head>
+      <SEO
+        urlPath="/contact"
+        title="Contact Us | Opti Realty"
+        description="Get in touch with Opti Realty for investments with cashback and rental returns. Call, email, or visit us."
+      />
       <div>
         <PageBanner
           title="Contact Us"

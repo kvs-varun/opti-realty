@@ -3,6 +3,7 @@ import '@/styles/globals.css';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useRouter } from 'next/router';
 import dynamic from 'next/dynamic';
+import SEO from '@/components/SEO';
 
 // Dynamically import PromotionsProvider with no SSR to avoid hydration issues
 const PromotionsProvider = dynamic(
@@ -12,9 +13,10 @@ const PromotionsProvider = dynamic(
 
 export default function App({ Component, pageProps }) {
   const router = useRouter();
-  
+
   return (
     <Layout>
+      <SEO urlPath={router.asPath || '/'} />
       <AnimatePresence mode="wait">
         <motion.div
           key={router.route}
