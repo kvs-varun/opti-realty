@@ -4,6 +4,19 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useRouter } from 'next/router';
 import dynamic from 'next/dynamic';
 import SEO from '@/components/SEO';
+import { Playfair_Display, Inter } from 'next/font/google';
+
+const playfairDisplay = Playfair_Display({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-playfair-display',
+});
+
+const inter = Inter({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-inter',
+});
 
 // Dynamically import PromotionsProvider with no SSR to avoid hydration issues
 const PromotionsProvider = dynamic(
@@ -15,7 +28,7 @@ export default function App({ Component, pageProps }) {
   const router = useRouter();
 
   return (
-    <Layout>
+            <Layout>
       <SEO urlPath={router.asPath || '/'} />
       <AnimatePresence mode="wait">
         <motion.div

@@ -2,33 +2,7 @@ import Head from 'next/head';
 import PageBanner from '@/components/PageBanner';
 import { motion } from 'framer-motion';
 import SEO from '@/components/SEO';
-
-const projects = [
-  {
-    name: 'Opti Grandeur',
-    location: 'Hyderabad',
-    price: 'Starting from ₹80L',
-    cashback: '50%',
-    highlights: ['Gated Community', 'EV Charging', 'Clubhouse', 'Gym'],
-    imageUrl: 'https://images.unsplash.com/photo-1568605114967-8130f3a36994?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
-  },
-  {
-    name: 'Opti Meadows',
-    location: 'Medchal',
-    price: 'Starting from ₹60L',
-    cashback: '50%',
-    highlights: ['24/7 Security', 'Landscaped Gardens', 'Swimming Pool', 'Solar Power'],
-    imageUrl: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
-  },
-  {
-    name: 'Opti Zenith',
-    location: 'Bachupally',
-    price: 'Starting from ₹70L',
-    cashback: '50%',
-    highlights: ['Smart Home Automation', 'Rooftop Lounge', 'Kids Play Area', 'Gym'],
-    imageUrl: 'https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
-  },
-];
+import { projects } from '@/data/projects';
 
 const containerVariants = {
   hidden: { opacity: 1 },
@@ -98,7 +72,8 @@ const Projects = () => {
                     {project.highlights.map(highlight => <li key={highlight} className="flex items-center"><svg className="w-4 h-4 mr-2 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7"></path></svg>{highlight}</li>)}
                   </ul>
                   <div className="mt-auto flex space-x-3">
-                    <a href="#" className="w-full text-center bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-full transition duration-300">Get Brochure</a>
+                    <a href={`/project/${project.slug}`} className="w-full text-center bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-full transition duration-300">Explore Project</a>
+                    <a href="#" className="w-full text-center border border-blue-600 text-blue-600 hover:bg-blue-50 font-bold py-2 px-4 rounded-full transition duration-300">Get Brochure</a>
                   </div>
                 </div>
               </motion.div>
